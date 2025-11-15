@@ -1,0 +1,19 @@
+# ملفات البيئة
+.env
+*.env
+.env.local
+
+# مجلدات الأسرار
+secrets/
+config/private/
+
+# بايثون
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Home Assistant
+.homeassistant/
+.storage/
